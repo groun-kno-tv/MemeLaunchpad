@@ -1,0 +1,4 @@
+*.sol linguist-language=Solidity
+*.js linguist-language=JavaScript
+*.jsx linguist-language=JavaScript
+*.py linguist-language=Python

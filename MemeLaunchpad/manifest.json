@@ -1,0 +1,12 @@
+{
+  "name": "MemeLaunchpad",
+  "created": "2025-10-23T19:40:25.227894Z",
+  "components": {
+    "contracts": 5,
+    "frontend_files": 6,
+    "docs": 20,
+    "examples": 10,
+    "tests": 30,
+    "assets": 10
+  }
+}
